@@ -1,0 +1,5 @@
+# invoice-semver-prom (ping-press) local ignores
+target/
+.cache/
+dist/
+.env.local
