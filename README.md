@@ -1,0 +1,1 @@
+Rust CLI that reads a CSV stream of invoice template versions, ignores # comment lines, evaluates semver range matches, and prints Prometheus gauges.
