@@ -9,3 +9,5 @@ fn main() {
     }
     println!("invoice_semver_valid_total {}\ninvoice_semver_invalid_total {}", ok, bad);
 }
+#[allow(dead_code)]
+fn trim_newlines(s: &str) -> &str { s.trim_end_matches(['\r', '\n']) }
